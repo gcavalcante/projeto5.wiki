@@ -6,7 +6,7 @@
 
 ## Local
 
-Biopark Educação, Sala de Aula 02, 19:30
+Biopark Educação, Sala de Aula 02, 11/05/2022, 19:30
 
 ## Método:
 
