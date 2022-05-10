@@ -1,5 +1,9 @@
 # Banca Qualificatória dia 11/05
 
+## Local
+
+Biopark Educação, Sala de Aula 02, 19:30
+
 ## Método:
 
  - Banca prática com demonstração do sistema pelo grupo em projeto onde espera-se uma apresentação de fim a fim. Fluxo de sistema completo.
