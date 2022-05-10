@@ -1,4 +1,8 @@
-# Banca Qualificatória dia 11/05
+## Objetivos
+
+- Validar o andamento dos projetos
+- Observar a captura de um MVP que atenda o usuário final (produto incremental)
+- Medir a Integração dos membros do projeto
 
 ## Local
 
